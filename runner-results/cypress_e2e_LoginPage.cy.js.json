@@ -1,0 +1,10 @@
+{
+  "suites": 1,
+  "tests": 2,
+  "passes": 2,
+  "pending": 0,
+  "failures": 0,
+  "start": "2025-12-08T19:23:47.328Z",
+  "duration": 7456,
+  "file": "cypress\\e2e\\LoginPage.cy.js"
+}
